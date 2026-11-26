@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <main>
+
+    <nav>
+     <div class="left">KANBAN BOARD</div>
+     <input type="text" id="searchInput" placeholder="Search tasks...">
+     <select id="filterPriority">
+        <option>all</option>
+        <option>high</option>
+        <option>medium</option>
+        <option>low</option>
+     </select>
+     <button class="clear-tasks">clear task</button>
+     <div class="right"><button id="add-toggle-modal">Add New Task</button></div>
+     <button class="theme-switcher">
+        <i class="ri-moon-fill"></i>
+     </button>
+    </nav>
+
+    <section class="board">
+
+     <div class="task-column" id="todo">
+        <div class="heading">
+            <div class="left">To Do</div>
+            <div class="right">count</div>
+        </div>
+        <!-- <div draggable="true" class="task">
+            <h2>Task 1</h2>
+            <p>Description for Task 1</p>
+            <button>Delete</button>
+        </div> -->
+     </div>
+
+     <div class="task-column" id="progress">
+         <div class="heading">
+            <div class="left">In Progress</div>
+            <div class="right">count</div>
+        </div>
+     </div>
+     
+     <div class="task-column" id="done">
+         <div class="heading">
+            <div class="left">Done</div>
+            <div class="right">count</div>
+        </div>      
+     </div>
+
+    </section>
+
+    </main>
+
+    <div class="modal">
+        <div class="center">
+        <input type="text" placeholder="task-title"  id="taskTitle">
+        <textarea placeholder="task-description"  id="taskDes"></textarea>
+         <select id="taskPriority">
+       <option>low</option>
+       <option>medium</option>
+      <option>high</option>
+    </select>
+        <button id="add-new-task" class="add-new-task-btn">Add Task</button>
+        </div>
+        <div class="bg"></div>
+    </div>
+        <script src="script.js"></script> 
+</body>
+</html>
