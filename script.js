@@ -40,8 +40,6 @@ let dragElement = null;
 
  }
 
- //जब किसी फंक्शन का काम कोई नई चीज़ बनाकर या कोई कैलकुलेशन करके बाहर देना होता है, तब return लगाना ज़रूरी होता है—ताकि बाहर वाला कोड उस चीज़ को इस्तेमाल कर सके।
-
  function createTask(title, description, priority){
     const div = document.createElement("div");
     div.classList.add("task");
@@ -94,7 +92,6 @@ if(!savedData) return;
 
  const saveTasks = JSON.parse(savedData);  //obj
 
- //obj pr for in lg skta hai
  for(const col in saveTasks){
     
  const column = document.querySelector(`#${col}`);
@@ -108,8 +105,6 @@ if(!savedData) return;
 
  }
 }
-
-//• Missing dragover event: By default, browsers do not allow elements to be dropped onto other elements. Calling e.preventDefault() inside dragenter isn't enough—you must also add a dragover listener to each column and call e.preventDefault() there, otherwise the drop event will never trigger.
 
 function addDragEventOnColumn(column){
 
@@ -143,6 +138,7 @@ function addDragEventOnColumn(column){
 }
 
 function setUpModals(){
+    
 //modal realted logic
 
 //add modal
@@ -160,9 +156,6 @@ document.addEventListener("keydown", function(e){
         modal.classList.remove("active");
     }
 });
-
-//append child only accepts the elemnt made by js
-//tasks add kerne
 
 function handleTasks(){
     let taskTitle = document.querySelector("#taskTitle");
